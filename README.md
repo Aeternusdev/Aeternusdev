@@ -8,7 +8,7 @@ self-taught tinkerer on linux
 - Terminal: Zorin's default one (until I stop being lazy and switch to *a certain* Rust terminal)
 - Editor: Micro
 
-<img src="assets/micro.png" width="600" alt="my desktop setup">
+<img src="assets/micro.png" width="900" alt="my desktop setup">
 
 
 ### About myself
